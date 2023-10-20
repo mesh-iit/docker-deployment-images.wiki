@@ -1,3 +1,19 @@
+## Available images
+| image  | Content           |
+|:------------------------------:|:------------------------------------------------:|
+| `Superbuild`                     | Contains the `superbuild` compiled with the default profile   |
+| `Superbuild-icub-head`           | Contains the `superbuild` compiled with the `icub-head`  profile   |
+| `Superbuild-icub-head-withuser`  | as `Superbuild-icub-head`, but the icub user is defined in order to facilitate the copy to/from the host solving file permission issues   |
+| `Superbuild-icubtest`           | Contains the `superbuild` compiled with robot-testing option enabled   |
+| `Superbuild-gazebo`           | Contains the `superbuild` compiled with Gazebo option enabled   |
+
+
+## Available images to remove
+| image  | Content           |
+|:------------------------------:|:------------------------------------------------:|
+| `Superbuild-nvidia`           | compiled fon nvidia  |
+
+
 ## Naming convention for docker images 
 
 We store our docker images on [GitHub Registry](https://github.com/orgs/icub-tech-iit/packages?repo_name=docker-deployment-images).
