@@ -1,17 +1,18 @@
 ## Available images
-| image  | Content           |
-|:------------------------------:|:------------------------------------------------:|
-| `Superbuild`                     | Contains the `superbuild` compiled with the default profile   |
-| `Superbuild-icub-head`           | Contains the `superbuild` compiled with the `icub-head`  profile   |
+| image                          | Content                                                                                                        |
+|:------------------------------:|:---------------------------------------------------------------------------------------------------------------:|
+| `Superbuild`                     | Contains the `superbuild` compiled with the default profile                                                   |
+| `Superbuild-icub-head`           | Contains the `superbuild` compiled with the `icub-head`  profile                                              |
 | `Superbuild-icub-head-withuser`  | as `Superbuild-icub-head`, but the icub user is defined in order to facilitate the copy to/from the host solving file permission issues   |
-| `Superbuild-icubtest`           | Contains the `superbuild` compiled with robot-testing option enabled   |
-| `Superbuild-gazebo`           | Contains the `superbuild` compiled with Gazebo option enabled   |
+| `Superbuild-icubtest`           | Contains the `superbuild` compiled with robot-testing option enabled                                           |
+| `Superbuild-gazebo`           | Contains the `superbuild` compiled with Gazebo option enabled + gazebo                                           |
+| `Superbuild-funnythings`           | Contains the `superbuild` compiled with demo option enabled and provides the application in [funny things repo](https://github.com/robotology/funny-things)   |
+| `Superbuild - ros2`                     | Contains the `superbuild` compiled with the default profile + ros2                                       |
+| `Gazebo`                     | Contains Gazebo + strictly necessary repos to work with it                                                          |
+| `Blender`                    | Superbuild + [blender](https://github.com/robotology/blender-robotics-utils)                                        |
+| `Grasp-the-ball`             | Contains all the necessary to run the `Grasp the ball demo`                                                         |
+| `Grasp-the-ball-gazebo`             | Contains all the necessary to run the `Grasp the ball demo` in Gazebo                                        |
 
-
-## Available images to remove
-| image  | Content           |
-|:------------------------------:|:------------------------------------------------:|
-| `Superbuild-nvidia`           | compiled fon nvidia  |
 
 
 ## Naming convention for docker images 
