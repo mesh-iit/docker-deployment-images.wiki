@@ -1,17 +1,18 @@
 ## Available images
-| image                          | Content                                                                                                        |
-|:------------------------------:|:---------------------------------------------------------------------------------------------------------------:|
-| `Superbuild`                     | Contains the `superbuild` compiled with the default profile                                                   |
-| `Superbuild-icub-head`           | Contains the `superbuild` compiled with the `icub-head`  profile                                              |
-| `Superbuild-icub-head-withuser`  | as `Superbuild-icub-head`, but the icub user is defined in order to facilitate the copy to/from the host solving file permission issues   |
-| `Superbuild-icubtest`           | Contains the `superbuild` compiled with robot-testing option enabled                                           |
-| `Superbuild-gazebo`           | Contains the `superbuild` compiled with Gazebo option enabled + gazebo                                           |
-| `Superbuild-funnythings`           | Contains the `superbuild` compiled with demo option enabled and provides the application in [funny things repo](https://github.com/robotology/funny-things)   |
-| `Superbuild - ros2`                     | Contains the `superbuild` compiled with the default profile + ros2                                       |
-| `Gazebo`                     | Contains Gazebo + strictly necessary repos to work with it                                                          |
-| `Blender`                    | Superbuild + [blender](https://github.com/robotology/blender-robotics-utils)                                        |
-| `Grasp-the-ball`             | Contains all the necessary to run the `Grasp the ball demo`                                                         |
-| `Grasp-the-ball-gazebo`             | Contains all the necessary to run the `Grasp the ball demo` in Gazebo                                        |
+All available images are listed in the following table. They are built starting from Ubuntu 22.04.
+| image                          | Content                                                                                          | Docker file |
+|:------------------------------:|:------------------------------------------------------------------------------------------------:|:------------------------------:|
+| `Superbuild`                     | Contains the `superbuild` compiled with the default profile      | [Dockerfile](https://github.com/icub-tech-iit/docker-deployment-images/blob/master/dockerfile_images/basic/superbuild/Dockerfile) |
+| `Superbuild-icub-head`           | Contains the `superbuild` compiled with the [`icub-head`](https://github.com/robotology/robotology-superbuild/blob/master/doc/cmake-options.md#icub-head)  profile |  [Dockerfile](https://github.com/icub-tech-iit/docker-deployment-images/blob/master/dockerfile_images/basic/superbuild-icubhead/Dockerfile) |
+| `Superbuild-icub-head-withuser`  | as `Superbuild-icub-head`, but the `icub-user` is defined in order to facilitate the copy to/from the host solving file permission issues   |  [Dockerfile](https://github.com/icub-tech-iit/docker-deployment-images/blob/master/dockerfile_images/basic/superbuild-icubhead-withuser/Dockerfile) |
+| `Superbuild-icubtest`           | Contains the `superbuild` compiled with [robot-testing option](https://github.com/robotology/robotology-superbuild/blob/master/doc/cmake-options.md#robot-testing) enabled  |  [Dockerfile](https://github.com/icub-tech-iit/docker-deployment-images/blob/master/dockerfile_images/basic/superbuild-icubtest/Dockerfile) |
+| `Superbuild-gazebo`           | Contains gazebo and the `superbuild` compiled with Gazebo option enabled  |  [Dockerfile](https://github.com/icub-tech-iit/docker-deployment-images/tree/master/dockerfile_images/basic/superbuild-gazebo) |
+| `Superbuild-funnythings`           | Contains the `superbuild` compiled with demo option enabled and provides the application in [funny things repo](https://github.com/robotology/funny-things)   |  [Dockerfile](https://github.com/icub-tech-iit/docker-deployment-images/blob/master/dockerfile_images/demos/funny-things/Dockerfile) |
+| `Superbuild - ros2`                     | Contains the `superbuild` compiled with the default profile + ros2  |  [Dockerfile](https://github.com/icub-tech-iit/docker-deployment-images/blob/master/dockerfile_images/basic/superbuild-ros2/Dockerfile) |
+| `Gazebo`                     | Contains Gazebo + strictly necessary repos to work with it  |  [Dockerfile](https://github.com/icub-tech-iit/docker-deployment-images/blob/master/dockerfile_images/basic/gazebo/Dockerfile) |
+| `Blender`                    | Superbuild + [blender](https://github.com/robotology/blender-robotics-utils) |  [Dockerfile](https://github.com/icub-tech-iit/docker-deployment-images/blob/master/dockerfile_images/demos/blender/Dockerfile) |
+| `Grasp-the-ball`             | Contains all the necessary to run the `Grasp the ball demo`  |  [Dockerfile](https://github.com/icub-tech-iit/docker-deployment-images/blob/master/dockerfile_images/demos/grasp-the-ball/Dockerfile) |
+| `Grasp-the-ball-gazebo`             | Contains all the necessary to run the `Grasp the ball demo` in Gazebo |  [Dockerfile](https://github.com/icub-tech-iit/docker-deployment-images/blob/master/dockerfile_images/demos/grasp-the-ball-gazebo/Dockerfile) |
 
 
 
