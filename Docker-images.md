@@ -8,8 +8,7 @@ All available images are listed in the following table. They are built starting 
 | `Superbuild-icubtest`           | Contains the `superbuild` compiled with [robot-testing option](https://github.com/robotology/robotology-superbuild/blob/master/doc/cmake-options.md#robot-testing) enabled  |  [Dockerfile](https://github.com/icub-tech-iit/docker-deployment-images/blob/master/dockerfile_images/basic/superbuild-icubtest/Dockerfile) |
 | `Superbuild-gazebo`           | Contains gazebo and the `superbuild` compiled with Gazebo option enabled  |  [Dockerfile](https://github.com/icub-tech-iit/docker-deployment-images/tree/master/dockerfile_images/basic/superbuild-gazebo) |
 | `Superbuild - ros2`                     | Contains the `superbuild` compiled with the default profile + ros2  |  [Dockerfile](https://github.com/icub-tech-iit/docker-deployment-images/blob/master/dockerfile_images/basic/superbuild-ros2/Dockerfile) |
-| `Gazebo`                     | Contains Gazebo + strictly necessary repos to work with it  |  [Dockerfile](https://github.com/icub-tech-iit/docker-deployment-images/blob/master/dockerfile_images/basic/gazebo/Dockerfile) |
-| `Blender`                    | Superbuild + [blender](https://github.com/robotology/blender-robotics-utils) |  [Dockerfile](https://github.com/icub-tech-iit/docker-deployment-images/blob/master/dockerfile_images/demos/blender/Dockerfile) |
+
 
 
 
