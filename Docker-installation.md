@@ -1,0 +1,2 @@
+Please follow the instructions you found [here](https://docs.docker.com/engine/install/ubuntu/).
+Then continue the [Post-installation steps for Linux](https://docs.docker.com/engine/install/linux-postinstall/). The last chapter [Configure default logging driver](https://docs.docker.com/engine/install/linux-postinstall/#configure-default-logging-driver) isn't  necessary.
