@@ -7,12 +7,10 @@ All available images are listed in the following table. They are built starting 
 | `Superbuild-icub-head-withuser`  | as `Superbuild-icub-head`, but the `icub-user` is defined in order to facilitate the copy to/from the host solving file permission issues   |  [Dockerfile](https://github.com/icub-tech-iit/docker-deployment-images/blob/master/dockerfile_images/basic/superbuild-icubhead-withuser/Dockerfile) |
 | `Superbuild-icubtest`           | Contains the `superbuild` compiled with [robot-testing option](https://github.com/robotology/robotology-superbuild/blob/master/doc/cmake-options.md#robot-testing) enabled  |  [Dockerfile](https://github.com/icub-tech-iit/docker-deployment-images/blob/master/dockerfile_images/basic/superbuild-icubtest/Dockerfile) |
 | `Superbuild-gazebo`           | Contains gazebo and the `superbuild` compiled with Gazebo option enabled  |  [Dockerfile](https://github.com/icub-tech-iit/docker-deployment-images/tree/master/dockerfile_images/basic/superbuild-gazebo) |
-| `Superbuild-funnythings`           | Contains the `superbuild` compiled with demo option enabled and provides the application in [funny things repo](https://github.com/robotology/funny-things)   |  [Dockerfile](https://github.com/icub-tech-iit/docker-deployment-images/blob/master/dockerfile_images/demos/funny-things/Dockerfile) |
 | `Superbuild - ros2`                     | Contains the `superbuild` compiled with the default profile + ros2  |  [Dockerfile](https://github.com/icub-tech-iit/docker-deployment-images/blob/master/dockerfile_images/basic/superbuild-ros2/Dockerfile) |
 | `Gazebo`                     | Contains Gazebo + strictly necessary repos to work with it  |  [Dockerfile](https://github.com/icub-tech-iit/docker-deployment-images/blob/master/dockerfile_images/basic/gazebo/Dockerfile) |
 | `Blender`                    | Superbuild + [blender](https://github.com/robotology/blender-robotics-utils) |  [Dockerfile](https://github.com/icub-tech-iit/docker-deployment-images/blob/master/dockerfile_images/demos/blender/Dockerfile) |
-| `Grasp-the-ball`             | Contains all the necessary to run the `Grasp the ball demo`  |  [Dockerfile](https://github.com/icub-tech-iit/docker-deployment-images/blob/master/dockerfile_images/demos/grasp-the-ball/Dockerfile) |
-| `Grasp-the-ball-gazebo`             | Contains all the necessary to run the `Grasp the ball demo` in Gazebo |  [Dockerfile](https://github.com/icub-tech-iit/docker-deployment-images/blob/master/dockerfile_images/demos/grasp-the-ball-gazebo/Dockerfile) |
+
 
 
 
@@ -51,7 +49,7 @@ where:
 
 _Side note: the image names use lower case for project tags (e.g. stable instead of Stable) because docker does not allow upper case letters in the repository name_
 
-### Custom images
+### Custom images -- DEPRECATED ⚠️ 
 
 **Custom images** are images that don't rely on `robotology-superbuild`, where we compile the single projects by hand instead.
 
